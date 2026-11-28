@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+.claude/
+.env*
+# local working material, not part of the website
+10k-websites/
+review/
